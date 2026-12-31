@@ -27,6 +27,8 @@ An independent, open-source skill designed to support practical FDM 3D printing 
 
 Currently in **public community beta**, with ongoing testing and improvements. Feedback on real-world usability, compatibility, documentation and code quality is welcome.
 
+The [real-world case studies](https://github.com/brad87us/3d-printing-skill/tree/main/docs/examples) show how I've applied these workflows to practical projects through measurement, prototyping, physical testing, iteration and documented outcomes. They reflect my own project experience, not independent benchmarks.
+
 [Releases](https://github.com/brad87us/3d-printing-skill/releases) · [Report an issue or suggest an improvement](https://github.com/brad87us/3d-printing-skill/issues)
 
 ## Find me elsewhere
